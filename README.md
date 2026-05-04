@@ -1,0 +1,12 @@
+## TODO
+
+- [ ] Make It Deploy on Vercel
+- [ ] Scaffold the UI
+- [ ] Setup DB w/ Neon
+- [ ] Add Auth
+- [ ] Image Uploading
+- [ ] Error Management
+- [ ] Routing for images/parallel routes
+- [ ] Delete With Server Actions
+- [ ] Analytics
+- [ ] Rate Limiting
